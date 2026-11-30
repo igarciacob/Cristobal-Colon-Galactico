@@ -28,15 +28,15 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/crearusuario/",
+          "raw": "http://192.168.100.8:8102/api/crearusuario/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "crearusuario",
@@ -53,7 +53,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n  \"nombe\": \"Elena\",\r\n  \"apellido\": \"Ríos Navarro\",\r\n  \"tipo\": \"capitan\",\r\n  \"habilidad\": [\"Mantenimiento\", \"Misiones largas\"]\r\n}",
+          "raw": "{\r\n  \"nombe\": \"Elena\",\r\n  \"apellido\": \"Ríos Navarro\",\r\n  \"tpo\": \"capitan\",\r\n  \"habilidad\": [\"Mantenimiento\", \"Misiones largas\"]\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -61,15 +61,15 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/crearusuario/",
+          "raw": "http://192.168.100.8:8102/api/crearusuario/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "crearusuario",
@@ -85,19 +85,19 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/consultarusuario/1/",
+          "raw": "http://192.168.100.8:8102/api/consultarusuario/100/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "consultarusuario",
-            "1",
+            "100",
             ""
           ]
         }
@@ -116,16 +116,26 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"nombre\": \"Elena María\",\n  \"apellidos\": \"Ríos Navarro\",\n  \"tipo\": \"capitan\",\n  \"habilidad\": [\"Cocinero\"]\n}"
+          "raw": "{\n  \"nombre\": \"Elena María\",\n  \"apellidos\": \"Ríos Navarro\",\n  \"tipo\": \"capitan\",\n  \"habilidad\": [\"Cocinero\"]\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
         },
         "url": {
-          "raw": "{{base_url}}/usuarios/{{usuario_id}}/modificar/",
+          "raw": "http://192.168.100.8:8102/usuarios/1/modificar/",
+          "protocol": "http",
           "host": [
-            "{{base_url}}"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
+          "port": "8102",
           "path": [
             "usuarios",
-            "{{usuario_id}}",
+            "1",
             "modificar",
             ""
           ]
@@ -139,15 +149,15 @@
         "method": "DELETE",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/eliminarusuarios/103/",
+          "raw": "http://192.168.100.8:8102/api/eliminarusuarios/103/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "eliminarusuarios",
@@ -178,15 +188,15 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/asignarmision/",
+          "raw": "http://192.168.100.8:8102/api/asignarmision/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "asignarmision",
@@ -202,19 +212,19 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/consultartripulacion/10/",
+          "raw": "http://192.168.100.8:8102/api/consultartripulacion/8/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "consultartripulacion",
-            "10",
+            "8",
             ""
           ]
         }
@@ -241,15 +251,15 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/finalizarmisiones/9/",
+          "raw": "http://192.168.100.8:8102/api/finalizarmisiones/9/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "finalizarmisiones",
@@ -280,15 +290,15 @@
           }
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/finalizarmisiones/10/",
+          "raw": "http://192.168.100.8:8102/api/finalizarmisiones/10/",
           "protocol": "http",
           "host": [
-            "127",
-            "0",
-            "0",
-            "1"
+            "192",
+            "168",
+            "100",
+            "8"
           ],
-          "port": "8000",
+          "port": "8102",
           "path": [
             "api",
             "finalizarmisiones",
@@ -305,7 +315,21 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": ""
+          "raw": "http://192.168.100.8:8102/api/consultarplanetascapitan/1/",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "100",
+            "8"
+          ],
+          "port": "8102",
+          "path": [
+            "api",
+            "consultarplanetascapitan",
+            "1",
+            ""
+          ]
         }
       },
       "response": []
